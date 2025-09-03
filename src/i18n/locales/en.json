@@ -1,0 +1,161 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "piles": "Piles",
+    "glazing": "Glazing",
+    "projects": "Projects",
+    "contacts": "Contact"
+  },
+  "hero": {
+    "title": "BIMx — European Quality Construction in Bali",
+    "subtitle": "In-house production. Modern technologies. Complete construction cycle.",
+    "cta": "Contact Us"
+  },
+  "about": {
+    "title": "About BIMx",
+    "description": "We are an innovative construction company in Bali combining European quality standards with deep understanding of local conditions. Our unique technologies and in-house production facilities allow us to deliver exceptional projects faster and with guaranteed quality.",
+    "founder": "Founder",
+    "team": "Our Team"
+  },
+  "advantages": {
+    "title": "Our Advantages",
+    "items": {
+      "concrete": {
+        "title": "Own Concrete Slabs",
+        "description": "High-quality precast concrete production"
+      },
+      "glazing": {
+        "title": "Glass Factory in Surabaya",
+        "description": "European standard double-glazed windows"
+      },
+      "geodesy": {
+        "title": "Geodetic Testing",
+        "description": "Precision soil analysis and measurements"
+      },
+      "standards": {
+        "title": "European Standards",
+        "description": "Quality that exceeds local requirements"
+      },
+      "engineering": {
+        "title": "Strong Engineering Team",
+        "description": "Experienced professionals with international expertise"
+      }
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "turnkey": {
+      "title": "Turnkey Construction",
+      "description": "Complete project implementation from design to delivery"
+    },
+    "piles": {
+      "title": "Piles & Foundations",
+      "description": "Reliable foundation solutions for any terrain"
+    },
+    "glazing": {
+      "title": "Glazing Systems",
+      "description": "Energy-efficient window and door systems"
+    },
+    "geodesy": {
+      "title": "Geodesy & Engineering",
+      "description": "Professional surveys and technical assessments"
+    },
+    "design": {
+      "title": "Design & Planning",
+      "description": "Architectural and engineering design services"
+    }
+  },
+  "projects": {
+    "title": "Our Projects",
+    "filter": {
+      "all": "All",
+      "residential": "Residential",
+      "commercial": "Commercial"
+    },
+    "viewDetails": "View Details",
+    "location": "Location",
+    "year": "Completed"
+  },
+  "technologies": {
+    "title": "Technologies",
+    "subtitle": "Innovation in Every Detail",
+    "concrete": {
+      "title": "Precast Concrete Production",
+      "description": "Our state-of-the-art facility produces high-strength concrete elements that significantly accelerate construction while ensuring consistent quality."
+    },
+    "glazing": {
+      "title": "Advanced Glazing Systems",
+      "description": "Energy-efficient double and triple glazing manufactured to European standards, providing excellent thermal and acoustic insulation."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "form": {
+      "name": "Your Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you! We'll contact you soon.",
+      "error": "Error sending message. Please try again."
+    },
+    "info": {
+      "address": "Bali, Indonesia",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Working Hours",
+      "hoursValue": "Mon-Fri: 9:00 - 18:00"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "piles": {
+    "hero": {
+      "title": "Foundations and Piles from BIMx",
+      "subtitle": "Reliable foundation for your future"
+    },
+    "description": "Our pile production technology ensures maximum strength and durability in Bali's humid climate conditions. We guarantee the stability of your building's foundation for decades.",
+    "advantages": {
+      "strength": {
+        "title": "High Strength",
+        "description": "Reinforced concrete piles withstand loads up to 150 tons"
+      },
+      "durability": {
+        "title": "Durability",
+        "description": "Special concrete composition for tropical climate"
+      },
+      "guarantee": {
+        "title": "Foundation Stability",
+        "description": "25-year warranty on all foundation works"
+      }
+    },
+    "cta": "Request Consultation"
+  },
+  "glazing": {
+    "hero": {
+      "title": "In-house Glass Production",
+      "subtitle": "European quality glazing systems"
+    },
+    "factory": "Our factory in Surabaya produces energy-efficient double and triple glazed units that meet the highest European standards.",
+    "advantages": {
+      "energy": {
+        "title": "Energy Efficiency",
+        "description": "Up to 40% reduction in cooling costs"
+      },
+      "quality": {
+        "title": "European Quality",
+        "description": "CE certified products"
+      },
+      "variety": {
+        "title": "Custom Solutions",
+        "description": "Any size and configuration"
+      }
+    },
+    "cta": "Get Quote"
+  }
+}

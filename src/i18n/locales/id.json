@@ -1,0 +1,161 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "services": "Layanan",
+    "piles": "Tiang Pancang",
+    "glazing": "Kaca",
+    "projects": "Proyek",
+    "contacts": "Kontak"
+  },
+  "hero": {
+    "title": "BIMx — Konstruksi Berkualitas Eropa di Bali",
+    "subtitle": "Produksi sendiri. Teknologi modern. Siklus konstruksi lengkap.",
+    "cta": "Hubungi Kami"
+  },
+  "about": {
+    "title": "Tentang BIMx",
+    "description": "Kami adalah perusahaan konstruksi inovatif di Bali yang menggabungkan standar kualitas Eropa dengan pemahaman mendalam tentang kondisi lokal. Teknologi unik dan fasilitas produksi kami sendiri memungkinkan kami menghadirkan proyek luar biasa lebih cepat dengan kualitas terjamin.",
+    "founder": "Pendiri",
+    "team": "Tim Kami"
+  },
+  "advantages": {
+    "title": "Keunggulan Kami",
+    "items": {
+      "concrete": {
+        "title": "Pelat Beton Sendiri",
+        "description": "Produksi beton pracetak berkualitas tinggi"
+      },
+      "glazing": {
+        "title": "Pabrik Kaca di Surabaya",
+        "description": "Jendela kaca ganda standar Eropa"
+      },
+      "geodesy": {
+        "title": "Pengujian Geodetik",
+        "description": "Analisis tanah dan pengukuran presisi"
+      },
+      "standards": {
+        "title": "Standar Eropa",
+        "description": "Kualitas melebihi persyaratan lokal"
+      },
+      "engineering": {
+        "title": "Tim Teknik yang Kuat",
+        "description": "Profesional berpengalaman dengan keahlian internasional"
+      }
+    }
+  },
+  "services": {
+    "title": "Layanan Kami",
+    "turnkey": {
+      "title": "Konstruksi Turnkey",
+      "description": "Implementasi proyek lengkap dari desain hingga penyerahan"
+    },
+    "piles": {
+      "title": "Tiang Pancang & Pondasi",
+      "description": "Solusi pondasi andal untuk segala medan"
+    },
+    "glazing": {
+      "title": "Sistem Kaca",
+      "description": "Sistem jendela dan pintu hemat energi"
+    },
+    "geodesy": {
+      "title": "Geodesi & Teknik",
+      "description": "Survei profesional dan penilaian teknis"
+    },
+    "design": {
+      "title": "Desain & Perencanaan",
+      "description": "Layanan desain arsitektur dan teknik"
+    }
+  },
+  "projects": {
+    "title": "Proyek Kami",
+    "filter": {
+      "all": "Semua",
+      "residential": "Residensial",
+      "commercial": "Komersial"
+    },
+    "viewDetails": "Lihat Detail",
+    "location": "Lokasi",
+    "year": "Selesai"
+  },
+  "technologies": {
+    "title": "Teknologi",
+    "subtitle": "Inovasi dalam Setiap Detail",
+    "concrete": {
+      "title": "Produksi Beton Pracetak",
+      "description": "Fasilitas canggih kami memproduksi elemen beton berkekuatan tinggi yang secara signifikan mempercepat konstruksi sambil memastikan kualitas konsisten."
+    },
+    "glazing": {
+      "title": "Sistem Kaca Canggih",
+      "description": "Kaca ganda dan tripel hemat energi yang diproduksi sesuai standar Eropa, memberikan isolasi termal dan akustik yang sangat baik."
+    }
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "form": {
+      "name": "Nama Anda",
+      "email": "Email",
+      "phone": "Nomor Telepon",
+      "message": "Pesan",
+      "submit": "Kirim Pesan",
+      "success": "Terima kasih! Kami akan segera menghubungi Anda.",
+      "error": "Kesalahan mengirim pesan. Silakan coba lagi."
+    },
+    "info": {
+      "address": "Bali, Indonesia",
+      "phone": "Telepon",
+      "email": "Email",
+      "hours": "Jam Kerja",
+      "hoursValue": "Sen-Jum: 9:00 - 18:00"
+    }
+  },
+  "footer": {
+    "rights": "Hak cipta dilindungi",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan"
+  },
+  "piles": {
+    "hero": {
+      "title": "Pondasi dan Tiang Pancang dari BIMx",
+      "subtitle": "Fondasi andal untuk masa depan Anda"
+    },
+    "description": "Teknologi produksi tiang pancang kami memastikan kekuatan dan daya tahan maksimum dalam kondisi iklim lembab Bali. Kami menjamin stabilitas fondasi bangunan Anda selama puluhan tahun.",
+    "advantages": {
+      "strength": {
+        "title": "Kekuatan Tinggi",
+        "description": "Tiang pancang beton bertulang menahan beban hingga 150 ton"
+      },
+      "durability": {
+        "title": "Daya Tahan",
+        "description": "Komposisi beton khusus untuk iklim tropis"
+      },
+      "guarantee": {
+        "title": "Stabilitas Pondasi",
+        "description": "Garansi 25 tahun untuk semua pekerjaan pondasi"
+      }
+    },
+    "cta": "Minta Konsultasi"
+  },
+  "glazing": {
+    "hero": {
+      "title": "Produksi Kaca Sendiri",
+      "subtitle": "Sistem kaca berkualitas Eropa"
+    },
+    "factory": "Pabrik kami di Surabaya memproduksi unit kaca ganda dan tripel hemat energi yang memenuhi standar Eropa tertinggi.",
+    "advantages": {
+      "energy": {
+        "title": "Efisiensi Energi",
+        "description": "Pengurangan biaya pendinginan hingga 40%"
+      },
+      "quality": {
+        "title": "Kualitas Eropa",
+        "description": "Produk bersertifikat CE"
+      },
+      "variety": {
+        "title": "Solusi Kustom",
+        "description": "Ukuran dan konfigurasi apa pun"
+      }
+    },
+    "cta": "Dapatkan Penawaran"
+  }
+}
