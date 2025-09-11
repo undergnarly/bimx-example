@@ -355,7 +355,7 @@ const TechnicalSpecificationPage = () => {
               <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">$1,100</div>
               <div className="text-lg text-gray-700 dark:text-gray-300">Полный пакет «под ключ»</div>
               <div className="text-sm text-gray-600 dark:text-gray-400 mt-2">
-                Скидка по пакету: <span className="line-through">$2,951</span> → <span className="text-green-600 font-semibold">$1,100</span>
+                + Хостинг: <span className="text-orange-600 font-semibold">2.7 млн IDR/год</span>
               </div>
             </div>
           </div>
@@ -386,11 +386,7 @@ const TechnicalSpecificationPage = () => {
                 </li>
                 <li className="flex items-center">
                   <CheckCircle className="w-4 h-4 text-green-500 mr-2" />
-                  Хостинг на 1 год
-                </li>
-                <li className="flex items-center">
-                  <CheckCircle className="w-4 h-4 text-green-500 mr-2" />
-                  Домен на 1 год
+                  Подключение существующего домена
                 </li>
                 <li className="flex items-center">
                   <CheckCircle className="w-4 h-4 text-green-500 mr-2" />
@@ -400,15 +396,11 @@ const TechnicalSpecificationPage = () => {
             </div>
 
             <div>
-              <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">🎯 Гарантии</h3>
+              <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">🎯 Условия работы</h3>
               <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-300">
                 <li className="flex items-center">
                   <Clock className="w-4 h-4 text-blue-500 mr-2" />
                   Срок выполнения: 3-4 недели
-                </li>
-                <li className="flex items-center">
-                  <CheckCircle className="w-4 h-4 text-green-500 mr-2" />
-                  Гарантия на работу: 6 месяцев
                 </li>
                 <li className="flex items-center">
                   <CheckCircle className="w-4 h-4 text-green-500 mr-2" />
@@ -420,42 +412,33 @@ const TechnicalSpecificationPage = () => {
                 </li>
               </ul>
 
+              <div className="mt-6 p-4 bg-orange-50 dark:bg-orange-900/20 rounded-lg">
+                <h4 className="font-semibold text-orange-800 dark:text-orange-200 mb-2">Не входит в стоимость</h4>
+                <ul className="space-y-1 text-sm text-orange-700 dark:text-orange-300">
+                  <li>• Хостинг Squarespace: 2.7 млн IDR/год</li>
+                  <li>• Домен у заказчика, подключение включено</li>
+                  <li>• Обучение не входит</li>
+                </ul>
+              </div>
+
               <div className="mt-6 p-4 bg-green-50 dark:bg-green-900/20 rounded-lg">
                 <h4 className="font-semibold text-green-800 dark:text-green-200 mb-2">Условия оплаты</h4>
                 <ul className="space-y-1 text-sm text-green-700 dark:text-green-300">
                   <li>• 50% ($550) — предоплата при заключении договора</li>
                   <li>• 50% ($550) — после завершения работ</li>
                 </ul>
+                <div className="mt-3 p-3 bg-blue-50 dark:bg-blue-900/20 rounded border border-blue-200 dark:border-blue-700">
+                  <h5 className="font-semibold text-blue-800 dark:text-blue-200 text-sm mb-2">Доп. услуги</h5>
+                  <p className="text-sm text-blue-700 dark:text-blue-300">
+                    <strong>Поддержка сайта: $100/месяц</strong><br/>
+                    Правки + небольшие работы (до 5ч в месяц)
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Contact Info */}
-        <section className="mb-8">
-          <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg text-center">
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">
-              Готовы начать работу над вашим сайтом?
-            </h3>
-            <p className="text-gray-600 dark:text-gray-300 mb-4">
-              Свяжитесь с нами для обсуждения деталей проекта
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a 
-                href="mailto:info@bimx.com" 
-                className="inline-flex items-center px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-colors"
-              >
-                Написать Email
-              </a>
-              <a 
-                href="https://wa.me/your-whatsapp-number" 
-                className="inline-flex items-center px-6 py-3 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-lg transition-colors"
-              >
-                WhatsApp
-              </a>
-            </div>
-          </div>
-        </section>
 
         {/* Footer Note */}
         <div className="text-center text-sm text-gray-500 dark:text-gray-400 border-t border-gray-200 dark:border-gray-700 pt-6">
