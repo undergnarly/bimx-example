@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Техническое задание - BIMx</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        h1 {
+            font-size: 28px;
+            color: #0066CC;
+            border-bottom: 3px solid #0066CC;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            font-size: 22px;
+            color: #1F2937;
+            margin: 30px 0 15px 0;
+            border-left: 4px solid #0066CC;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            font-size: 18px;
+            color: #374151;
+            margin: 20px 0 10px 0;
+        }
+        
+        h4 {
+            font-size: 16px;
+            color: #4B5563;
+            margin: 15px 0 8px 0;
+        }
+        
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin: 10px 0 10px 20px;
+        }
+        
+        li {
+            margin-bottom: 5px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #0066CC;
+            color: white;
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .header-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #0066CC;
+        }
+        
+        .header-info strong {
+            color: #0066CC;
+        }
+        
+        .section-divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #0066CC, #transparent);
+            margin: 40px 0;
+        }
+        
+        .highlight-box {
+            background: #f0f7ff;
+            border: 1px solid #0066CC;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .price-highlight {
+            background: #0066CC;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .checkmark {
+            color: #10B981;
+            font-weight: bold;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #0066CC;
+            text-align: center;
+            color: #6B7280;
+            font-style: italic;
+        }
+        
+        @media print {
+            body { margin: 0; padding: 15px; }
+            .header-info { break-inside: avoid; }
+            h2 { break-after: avoid; }
+            table { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+<h1>ТЕХНИЧЕСКОЕ ЗАДАНИЕ</h1>
+<h2 style="margin-top: 0; border-left: none; padding-left: 0;">Разработка корпоративного сайта BIMx</h2>
+
+<div class="header-info">
+    <p><strong>Заказчик:</strong> BIMx Construction Company</p>
+    <p><strong>Исполнитель:</strong> Web Development Team</p>
+    <p><strong>Дата:</strong> Сентябрь 2024</p>
+    <p><strong>Дедлайн:</strong> 30 сентября 2024</p>
+    <p><strong>Стоимость проекта:</strong> $1,100</p>
+</div>
+
+<hr class="section-divider">
+
+<h2>1. ОБЩАЯ ИНФОРМАЦИЯ О ПРОЕКТЕ</h2>
+
+<h3>1.1 Описание компании</h3>
+<p>BIMx — инновационная строительная компания на острове Бали, специализирующаяся на строительстве высококачественных объектов с применением европейских стандартов качества и современных технологий.</p>
+
+<h3>1.2 Цели проекта</h3>
+<ul>
+    <li>Создание современного корпоративного сайта</li>
+    <li>Повышение узнаваемости бренда BIMx</li>
+    <li>Привлечение новых клиентов</li>
+    <li>Демонстрация портфолио и услуг</li>
+    <li>Генерация лидов через контактные формы</li>
+</ul>
+
+<h3>1.3 Целевая аудитория</h3>
+<ul>
+    <li>Частные клиенты, планирующие строительство на Бали</li>
+    <li>Инвесторы в недвижимость</li>
+    <li>Архитекторы и дизайнеры</li>
+    <li>Корпоративные клиенты</li>
+    <li>Международные партнеры</li>
+</ul>
+
+<h2>2. ТЕХНИЧЕСКАЯ ПЛАТФОРМА</h2>
+
+<h3>2.1 Выбор платформы</h3>
+<div class="highlight-box">
+    <p><strong>Squarespace</strong> — профессиональная платформа для создания сайтов с:</p>
+    <ul>
+        <li>Готовыми адаптивными шаблонами</li>
+        <li>Встроенной системой управления контентом</li>
+        <li>Автоматическими обновлениями безопасности</li>
+        <li>SSL-сертификатами</li>
+        <li>Хостингом и техподдержкой 24/7</li>
+    </ul>
+</div>
+
+<h3>2.2 Преимущества Squarespace</h3>
+<ul>
+    <li>Быстрый запуск (2-3 недели)</li>
+    <li>Профессиональный дизайн</li>
+    <li>SEO-оптимизация из коробки</li>
+    <li>Мобильная адаптивность</li>
+    <li>Простота управления контентом</li>
+</ul>
+
+<h2>3. СТРУКТУРА САЙТА</h2>
+
+<h3>3.1 Главная страница</h3>
+<p><strong>Блоки:</strong></p>
+<ul>
+    <li>Hero-секция с фоновым видео/фото</li>
+    <li>О компании (краткий обзор)</li>
+    <li>Ключевые преимущества (5 блоков)</li>
+    <li>Обзор услуг</li>
+    <li>Избранные проекты</li>
+    <li>Технологии и инновации</li>
+    <li>Контактная форма</li>
+    <li>Отзывы клиентов</li>
+</ul>
+
+<h3>3.2 Страница "О компании"</h3>
+<ul>
+    <li>История компании</li>
+    <li>Миссия и ценности</li>
+    <li>Команда (фото и описания)</li>
+    <li>Достижения и сертификаты</li>
+    <li>Временная шкала развития</li>
+</ul>
+
+<h3>3.3 Услуги</h3>
+<p><strong>Отдельные страницы:</strong></p>
+<ul>
+    <li>Сваи и фундаменты</li>
+    <li>Стеклопакеты и остекление</li>
+    <li>Проектирование</li>
+    <li>Строительство под ключ</li>
+    <li>Геодезические работы</li>
+</ul>
+
+<h3>3.4 Портфолио проектов</h3>
+<ul>
+    <li>Галерея завершенных проектов</li>
+    <li>Фильтры по типу (жилые/коммерческие)</li>
+    <li>Детальные страницы проектов</li>
+    <li>Карта проектов на Бали</li>
+</ul>
+
+<h2>4. ФУНКЦИОНАЛЬНЫЕ ТРЕБОВАНИЯ</h2>
+
+<h3>4.1 Многоязычность</h3>
+<ul>
+    <li>Английский (основной)</li>
+    <li>Индонезийский (бахаса)</li>
+    <li>Русский (для российских клиентов)</li>
+    <li>Переключатель языков в хедере</li>
+</ul>
+
+<h3>4.2 Адаптивный дизайн</h3>
+<ul>
+    <li>Desktop (1920px+)</li>
+    <li>Laptop (1024px-1919px)</li>
+    <li>Tablet (768px-1023px)</li>
+    <li>Mobile (320px-767px)</li>
+</ul>
+
+<h2>5. ДИЗАЙН И БРЕНДИНГ</h2>
+
+<h3>5.1 Стиль</h3>
+<ul>
+    <li>Современный минималистичный дизайн</li>
+    <li>Премиальный корпоративный стиль</li>
+    <li>Акцент на качестве и профессионализме</li>
+</ul>
+
+<h3>5.2 Цветовая схема</h3>
+<ul>
+    <li>Основной: Белый (#FFFFFF)</li>
+    <li>Акцентный: Синий (#0066CC)</li>
+    <li>Дополнительный: Серый (#4B5563)</li>
+    <li>Золотой акцент: (#D4AF37)</li>
+</ul>
+
+<h2>6. ЭТАПЫ РАБОТЫ И СРОКИ</h2>
+
+<table>
+    <tr>
+        <th>Этап</th>
+        <th>Описание</th>
+        <th>Срок</th>
+    </tr>
+    <tr>
+        <td>Этап 1</td>
+        <td>Планирование и дизайн</td>
+        <td>5 дней</td>
+    </tr>
+    <tr>
+        <td>Этап 2</td>
+        <td>Контент и наполнение</td>
+        <td>7 дней</td>
+    </tr>
+    <tr>
+        <td>Этап 3</td>
+        <td>Функционал и интеграции</td>
+        <td>3 дня</td>
+    </tr>
+    <tr>
+        <td>Этап 4</td>
+        <td>Запуск и настройка</td>
+        <td>2 дня</td>
+    </tr>
+</table>
+
+<div class="highlight-box">
+    <p><strong>Общий срок: 17 рабочих дней до 30 сентября 2024</strong></p>
+</div>
+
+<h2>7. ДЕТАЛЬНАЯ СМЕТА РАБОТ</h2>
+
+<table>
+    <tr>
+        <th>Категория</th>
+        <th>Стоимость</th>
+    </tr>
+    <tr>
+        <td>Разработка и дизайн</td>
+        <td>$1,160</td>
+    </tr>
+    <tr>
+        <td>Контент и медиа</td>
+        <td>$790</td>
+    </tr>
+    <tr>
+        <td>Техническая настройка</td>
+        <td>$480</td>
+    </tr>
+    <tr>
+        <td>Тестирование и запуск</td>
+        <td>$240</td>
+    </tr>
+    <tr>
+        <td>Дополнительные расходы</td>
+        <td>$281</td>
+    </tr>
+    <tr style="background-color: #f0f7ff;">
+        <td><strong>ПРОМЕЖУТОЧНАЯ СУММА</strong></td>
+        <td><strong>$2,951</strong></td>
+    </tr>
+    <tr style="background-color: #10B981; color: white;">
+        <td><strong>СКИДКА ПО ПАКЕТУ</strong></td>
+        <td><strong>-$1,851</strong></td>
+    </tr>
+</table>
+
+<div class="price-highlight">
+    ИТОГО К ОПЛАТЕ: $1,100
+</div>
+
+<h2>8. ЧТО ВКЛЮЧЕНО В СТОИМОСТЬ</h2>
+
+<div class="highlight-box">
+    <h3><span class="checkmark">✓</span> Полный пакет "под ключ"</h3>
+    <ul>
+        <li><span class="checkmark">✓</span> Современный адаптивный дизайн</li>
+        <li><span class="checkmark">✓</span> 6 основных страниц + портфолио</li>
+        <li><span class="checkmark">✓</span> Многоязычность (3 языка)</li>
+        <li><span class="checkmark">✓</span> SEO оптимизация</li>
+        <li><span class="checkmark">✓</span> Интеграция аналитики</li>
+        <li><span class="checkmark">✓</span> Контактные формы</li>
+        <li><span class="checkmark">✓</span> Хостинг на 1 год</li>
+        <li><span class="checkmark">✓</span> Домен на 1 год</li>
+        <li><span class="checkmark">✓</span> SSL сертификат</li>
+        <li><span class="checkmark">✓</span> Обучение управлению</li>
+        <li><span class="checkmark">✓</span> Техподдержка 1 месяц</li>
+    </ul>
+</div>
+
+<h3>🎯 Гарантии</h3>
+<ul>
+    <li>Срок выполнения: до 30 сентября 2024</li>
+    <li>Гарантия на работу: 6 месяцев</li>
+    <li>Бесплатные правки: 3 раунда</li>
+    <li>Соответствие макетам: 100%</li>
+</ul>
+
+<h2>9. УСЛОВИЯ ОПЛАТЫ</h2>
+
+<h3>9.1 График платежей</h3>
+<ul>
+    <li><strong>50% ($550)</strong> — предоплата при заключении договора (сейчас)</li>
+    <li><strong>50% ($550)</strong> — после полного завершения работ до 30 сентября 2024</li>
+</ul>
+
+<h3>9.2 Способы оплаты</h3>
+<ul>
+    <li>Банковский перевод</li>
+    <li>PayPal</li>
+    <li>Криптовалюта (Bitcoin, USDT)</li>
+</ul>
+
+<h2>10. ТРЕБОВАНИЯ К ЗАКАЗЧИКУ</h2>
+
+<h3>10.1 Предоставить материалы</h3>
+<ul>
+    <li>Тексты и описания услуг</li>
+    <li>Логотип и фирменный стиль</li>
+    <li>Фотографии проектов (высокое разрешение)</li>
+    <li>Контактная информация</li>
+    <li>Доступы к существующим аккаунтам (если есть)</li>
+</ul>
+
+<h3>10.2 Обратная связь</h3>
+<ul>
+    <li>Ответ на вопросы в течение 24 часов</li>
+    <li>Согласование макетов в течение 48 часов</li>
+    <li>Присутствие на созвонах по проекту</li>
+</ul>
+
+<h2>11. ПОСЛЕПРОЕКТНАЯ ПОДДЕРЖКА</h2>
+
+<h3>11.1 Техподдержка (1 месяц бесплатно)</h3>
+<ul>
+    <li>Консультации по управлению сайтом</li>
+    <li>Исправление технических ошибок</li>
+    <li>Помощь с обновлением контента</li>
+</ul>
+
+<h3>11.2 Дополнительные услуги</h3>
+<table>
+    <tr>
+        <th>Услуга</th>
+        <th>Стоимость</th>
+    </tr>
+    <tr>
+        <td>Контент-маркетинг</td>
+        <td>$300/месяц</td>
+    </tr>
+    <tr>
+        <td>SEO продвижение</td>
+        <td>$500/месяц</td>
+    </tr>
+    <tr>
+        <td>Техподдержка расширенная</td>
+        <td>$150/месяц</td>
+    </tr>
+    <tr>
+        <td>Создание дополнительных страниц</td>
+        <td>$75/страница</td>
+    </tr>
+</table>
+
+<div class="footer">
+    <p><em>Данное техническое задание является официальным документом и основой для заключения договора на разработку сайта BIMx.</em></p>
+    <p><strong>Подготовлено:</strong> 3 сентября 2024</p>
+    <p><strong>Действительно до:</strong> 3 октября 2024</p>
+</div>
+
+</body>
+</html>

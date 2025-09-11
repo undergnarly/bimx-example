@@ -11,6 +11,7 @@ const GlazingPage = lazy(() => import('./pages/GlazingPage'));
 const ProjectsPage = lazy(() => import('./pages/ProjectsPage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
+const TechnicalSpecificationPage = lazy(() => import('./pages/TechnicalSpecificationPage'));
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
               <Route path="/projects" element={<ProjectsPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/contact" element={<ContactPage />} />
+              <Route path="/tz" element={<TechnicalSpecificationPage />} />
             </Routes>
           </Suspense>
         </Layout>
